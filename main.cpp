@@ -1,5 +1,6 @@
 #include "str/str_ops.h"
 #include <iostream>
+#include <limits>
 
 using namespace std;
 
